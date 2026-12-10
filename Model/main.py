@@ -3,7 +3,12 @@ from google import genai
 import os
 
 # Load context
-os.environ["GOOGLE_API_KEY"] = "AIzaSyD4qT6ucTQSoDDo72YwpHCmchMOImyWids"
+
+api_key = os.getenv("GOOGLE_API_KEY")
+
+if not api_key:
+    raise RuntimeError("GOOGLE_API_KEY environment variable is not set.")
+
 def load_context(base_folder):
     contexts = []
 
