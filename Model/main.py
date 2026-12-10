@@ -62,7 +62,7 @@ The test must directly test the function provided above.
 """
 
 
-client = genai.Client(api_key=os.getenv("GOOGLE_API_KEY"))
+client = genai.Client(api_key=api_key)
 
 # Send a request
 response = client.models.generate_content(
